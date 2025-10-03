@@ -6,7 +6,7 @@ Proyek ini merupakan ujian coding untuk aplikasi rumah sakit Stella Maris, yang 
 ## Struktur Folder
 - `hospital-stella-maris-web/`: Frontend aplikasi web rumah sakit.
 - `hospital-stella-maris/`: Backend aplikasi rumah sakit.
-- `socket-server/`: Server socket untuk komunikasi real-time.
+- `socket-server/`: Server socket untuk notifikasi real-time.
 
 ## Cara Menjalankan
 
@@ -16,21 +16,29 @@ Proyek ini merupakan ujian coding untuk aplikasi rumah sakit Stella Maris, yang 
    ```bash
    npm install
 3. Jalankan aplikasi:
+    ```bash
     npm run dev
 
 ## Backend
 Masuk ke direktori `hospital-stella-maris/`.
 
 1. Instal dependensi:
+   ```bash
    composer install
-2. cp .env.example .env
-3. php artisan key:generate
-4. php artisan migrate
-5. php artisan serve
+2. ```bash
+   cp .env.example .env
+3. ```bash
+   php artisan key:generate
+4. ```bash
+   php artisan migrate
+5. ```bash
+   php artisan serve
 
 ## Server Socket
 1. Masuk ke direktori `socket-server/`.
 2. Instal dependensi:
+   ```bash
    npm install
 3. Jalankan server:
+   ```bash
    node server.js
