@@ -31,7 +31,11 @@ Masuk ke direktori `hospital-stella-maris/`.
    php artisan key:generate
 4. ```bash
    php artisan migrate
-5. ```bash
+5.  ```bash
+  php artisan make:seeder DoctorSeeder
+6.  ```bash
+  php artisan make:seeder MedicalDrugSeeder
+7. ```bash
    php artisan serve
 
 ## Server Socket
