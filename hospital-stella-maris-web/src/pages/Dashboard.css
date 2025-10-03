@@ -1,0 +1,180 @@
+/* Layout utama */
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* Sidebar kiri */
+.sidebar {
+  width: 220px;
+  background-color: #4f46e5;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.sidebar h2 {
+  margin: 0 0 10px 0;
+}
+
+/* User info + notifikasi */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.user-info p {
+  margin: 0;
+}
+
+/* Notifikasi */
+.notification {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+
+.notification .badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: #e11d48;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 12px;
+  padding: 2px 6px;
+}
+
+/* Dropdown muncul di bawah icon */
+.notif-dropdown {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  width: 220px;
+  max-height: 300px;
+  overflow-y: auto;
+  background-color: #fff;
+  color: #1f2937;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 10px;
+  z-index: 100;
+}
+
+.notification:hover .notif-dropdown {
+  display: block;
+}
+
+.notif-item {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.notif-item:last-child {
+  border-bottom: none;
+}
+
+/* Sidebar nav link */
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar a {
+  padding: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #fff;
+  transition: background-color 0.3s;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background-color: #4338ca;
+}
+
+/* Sidebar logout button */
+.sidebar button {
+  margin-top: auto;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #e11d48;
+  color: #fff;
+  transition: background-color 0.3s;
+}
+
+.sidebar button:hover {
+  background-color: #b91c1c;
+}
+
+/* Konten utama */
+.dashboard-content {
+  margin-left: 240px;
+  padding: 30px;
+  overflow-y: auto;
+  background-color: #f5f5f5;
+  flex: 1;
+}
+
+/* Panel card untuk halaman queue / drugs */
+.panel-card {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  background-color: #fff;
+  margin-bottom: 20px;
+}
+
+.panel-card button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #4f46e5;
+  color: #fff;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.panel-card button:hover {
+  background-color: #4338ca;
+}
+
+.panel-card select {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Error / message text */
+.message {
+  margin-top: 10px;
+  color: #1f2937;
+}
+
+.message.error {
+  color: red;
+}
